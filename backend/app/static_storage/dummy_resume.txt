@@ -1,0 +1,54 @@
+Mobile: +91-8889542079
+ Meharjot Singh Oberoi
+ Email: meharjot2405@gmail.com
+ LinkedIn: meharjot-singh-2405mso
+ TECHNICAL SKILLS
+ GitHub: siddak24
+ Languages: Java, Python, C++, JavaScript, PHP, Dart, SQL
+ Frameworks & Tools: WordPress, Shopify, Flutter, JDBC, Servlets, JSP, Git, Apache Tomcat, Postman
+ Frontend: HTML, CSS, JavaScript, Java Swing, Liquid (Shopify), React (basics)
+ Databases: MySQL, Firebase, phpMyAdmin, XAMPP
+ Concepts: OOP, DSA, REST APIs, SEO Optimization, Page Speed, Multithreading, MVC, Debugging, Networking
+ PROJECT EXPERIENCE
+ Insta Clone App (Flutter) — GitHub
+ • Developed a complete Instagram-style social media application using Flutter & Dart, integrating Firebase Authen
+tication and Firestore for seamless user login, real-time post interactions, and robust data synchronization.
+ • Implemented photo posting, likes, comments, user follow system, and persistent profile states while designing a
+ polished, mobile-optimized UI with smooth animations, interactive components, and Material Design consistency.
+ • Improved app speed using optimized Firestore queries, image caching, asynchronous functions, and lazy loading,
+ ensuring smooth performance even across older devices and unstable network conditions.
+ Facial Recognition System — GitHub
+ • Created a real-time facial recognition attendance platform using Python, OpenCV, and MySQL, enabling auto
+matic identity verification and instant attendance logging directly from live video input.
+ • Enhanced recognition performance using image preprocessing, lighting normalization, face alignment, and refined
+ encoding thresholds to significantly reduce false positives and improve accuracy across diverse environments.
+ • Built structured MySQL models for user data, attendance logs, and record history, integrating them with a stable
+ backend flow connecting live camera frames to real-time database updates.
+ Remote Desktop Access Application — GitHub
+ • Engineered a LAN-based remote desktop sharing and control system using Java & Python, implementing custom
+ socket communication protocols for efficient transmission of screen frames and input signals.
+ • Designed a multi-threaded client-server architecture capable of handling multiple sessions, using optimized frame
+ compression, asynchronous I/O, and continuous stream buffering to minimize latency.
+ • Added authentication layers, connection stability checks, and automatic error recovery to ensure secure and uninter
+rupted access even under fluctuating network conditions.
+ CSE Department Scheduler (In Progress)
+ • Building a JavaSwing+JDBCbasedschedulingsystemthatautomatesfacultyallocation, slot creation, and timetable
+ generation using a normalized MySQL backend.
+ • Implementing conflict detection algorithms to eliminate overlapping sessions while designing interactive UI compo
+nents with dynamic forms, editable tables, and clear navigation flows.
+ Portfolio Website
+ • Designed and developed a fully responsive portfolio using HTML, CSS, and JavaScript, optimized for fast loading,
+ SEOcompatibility, mobile responsiveness, and professional project showcasing.
+ EDUCATION
+ Bharati Vidyapeeth College of Engineering, Pune
+ 2023–2027 B.Tech in Computer Science and Engineering
+ Relevant Coursework: DSA, DBMS, OS, CN, Software Engineering, OOP
+ IBS International School, Ujjain
+ St. Mary’s Convent Sr. Sec School, Ujjain
+ ACHIEVEMENTS & ADDITIONAL DETAILS
+ 2022–2023 12th– CBSE
+ 2020–2021 10th– CBSE
+ Certifications: NPTEL– DBMS, NPTEL– Ethical Hacking, Google Digital Marketing, WordPress Basics Soft Skills:
+ Problem Solving, Communication, Teamwork, Adaptability Interests: Web Development, E-Commerce Sites, UX, Mo
+bile Apps, Sports
+ 1

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy==2.0.20
+mysql-connector-python
+alembic
+pydantic
+python-multipart
+aiofiles
+redis
+rq
+python-dotenv
+requests
+python-docx
+pdfkit
+Jinja2
+boto3

@@ -1,0 +1,5 @@
+- [ ] Update BulkSend schema in schemas.py to support per-email job details
+- [ ] Modify /ui HTML in main.py to allow adding multiple emails with individual job requirements
+- [ ] Change tasks.py to generate and send PDF attachments instead of DOCX
+- [ ] Refine LLM prompt in llm_utils.py for higher quality, well-written resumes
+- [ ] Test the updated UI and PDF sending functionality
